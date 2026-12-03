@@ -1,0 +1,19 @@
+STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+
+Student: Copon
+Student ID: TUPM-26-1942
+Random Seed: 261942
+Selected Features: Feature_179, Feature_120, Feature_447, Feature_361, Feature_579
+Bootstrap Repetitions: 220
+
+Largest Change in Mean Difference: Feature_579
+Change Value: 0.0008
+
+Features with Changed Difference Sign: 0
+Features with Changed Ranking: 0
+
+Reproducibility Verified: True
+
+INTERPRETATION:
+Available-case analysis excludes missing measurements, while median imputation replaces missing values using the full-dataset median.
+Differences in bootstrap confidence intervals and feature rankings indicate sensitivity to data preparation.
